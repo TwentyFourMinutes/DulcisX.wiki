@@ -1,0 +1,1 @@
+*If you think there is anything missing or wrong, feel free to create an [issue](https://github.com/TwentyFourMinutes/DulcisX/issues).*
