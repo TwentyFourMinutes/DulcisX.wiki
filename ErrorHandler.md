@@ -2,7 +2,7 @@
 
 ### Quick Links
 
-- *[**D**ulcisX **D**ocumentation **O**verview](https://github.com/TwentyFourMinutes/DulcisX/tree/master/SDK%20Documentation)*
+- *[**D**ulcisX **D**ocumentation **O**verview](https://github.com/TwentyFourMinutes/DulcisX/wiki)*
 - *[**M**icrosoft **D**ocs](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.errorhandler?view=visualstudiosdk-2017)*
 
 ### About
