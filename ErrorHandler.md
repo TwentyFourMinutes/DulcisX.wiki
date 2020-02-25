@@ -7,5 +7,5 @@
 
 ### About
 
-There is nothing to be documented, at least for now. If you think else feel free to create an [issue](https://github.com/TwentyFourMinutes/DulcisX/issues).
+There is nothing to be documented, at least for now.
 
