@@ -11,8 +11,8 @@ If you happen to cross the line to a built in Utility/Helper class or similar, w
 
 ## About
 
-- Hyperlinks which are bold are Types which are provided by DulcisX.
-- Hyperlinks which aren't are Types which are provided by the VS SDK.
+- Hyperlinks which are bold, are Types which are provided by DulcisX.
+- Hyperlinks which aren't bold, are Types which are provided by the VS SDK.
 - Hyperlinks which are suffixed by a `>` indicate, that you will get redirect to a more detailed description of this Type.
 
 Currently the documentation provides an overview over the following categories:
