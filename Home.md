@@ -25,12 +25,12 @@ Lists helpful Types which are implemented by the VS SDK, but are hard to find.
 
 ### Low-level (COM)
 
-- [HierarchyUtilities >](https://github.com/TwentyFourMinutes/DulcisX/blob/master/SDK%20Documentation/HierarchyUtilities.md)
-- [ComUtilities >](https://github.com/TwentyFourMinutes/DulcisX/blob/master/SDK%20Documentation/ComUtilities.md)
+- [HierarchyUtilities >](https://github.com/TwentyFourMinutes/DulcisX/wiki/HierarchyUtilities)
+- [ComUtilities >](https://github.com/TwentyFourMinutes/DulcisX/wiki/ComUtilities)
 
 ### Others
 
-- [ErrorHandler >](https://github.com/TwentyFourMinutes/DulcisX/blob/master/SDK%20Documentation/ErrorHandler.md)
+- [ErrorHandler >](https://github.com/TwentyFourMinutes/DulcisX/wiki/ErrorHandler)
 
 ---
 
@@ -40,7 +40,7 @@ Lists DulcisX Enums which merge their appropriate VS SDK enums.
 
 ### Hierarchy
 
-- [**VsRDTAttributeX >**](https://github.com/TwentyFourMinutes/DulcisX/blob/master/SDK%20Documentation/VsRDTAttributeX.md)
+- [**VsRDTAttributeX >**](https://github.com/TwentyFourMinutes/DulcisX/wiki/VsRDTAttributeX)
   - [__VSRDTATTRIB](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib?view=visualstudiosdk-2017)
   - [__VSRDTATTRIB1](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib1?view=visualstudiosdk-2017)
   - [__VSRDTATTRIB2](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib2?view=visualstudiosdk-2017)
