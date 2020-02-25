@@ -13,7 +13,3 @@ This enum hoists all the following enums with their given value.
 - [__VSRDTATTRIB1](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib1?view=visualstudiosdk-2017)
 - [__VSRDTATTRIB2](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib2?view=visualstudiosdk-2017)
 
----
-
-*If you think there is anything missing or wrong, feel free to create an [issue](https://github.com/TwentyFourMinutes/DulcisX/issues).*
-
