@@ -2,7 +2,7 @@
 
 ### Quick Links
 
-- *[**D**ulcisX **D**ocumentation **O**verview](https://github.com/TwentyFourMinutes/DulcisX/wiki)*
+- *[**D**ulcisX **D**ocumentation **O**verview](https://github.com/TwentyFourMinutes/DulcisX/wiki/SDK)*
 - *[Sourcecode](https://github.com/TwentyFourMinutes/DulcisX/blob/master/src/DulcisX/DulcisX/Core/Models/Enums/VisualStudio/VsRDTAttributeX.cs)*
 
 ### About
