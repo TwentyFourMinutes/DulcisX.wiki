@@ -1,5 +1,6 @@
-# Welcome to the Documentation
-It contains additional information to the already existing Visual Studio SDK and much more.
+# Welcome to the Wiki
+
+Here your search hopefully comes to an end. The wiki covers a lot of topics, the wiki contains the documentation and guides over this package and additional documentation about the existing Visual Studio SDK. 
 
 ## Contribute to the Docs
 
