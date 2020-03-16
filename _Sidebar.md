@@ -1,1 +1,1 @@
-[[Home](https://github.com/TwentyFourMinutes/DulcisX/wiki)] [Library]() [[SDK](https://github.com/TwentyFourMinutes/DulcisX/wiki/SDK)]
+[Home](https://github.com/TwentyFourMinutes/DulcisX/wiki) \* [Library]() \* [SDK](https://github.com/TwentyFourMinutes/DulcisX/wiki/SDK)
