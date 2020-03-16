@@ -8,7 +8,7 @@ It contains additional information to the already existing Visual Studio SDK and
 
 ## Contribute to the Docs
 
-If you happen to cross the line to a built in Utility/Helper class or similar, which is built into the VS SDK and it isn't covered by this documentation, please create an [issue](https://github.com/TwentyFourMinutes/DulcisX/issues/new?assignees=TwentyFourMinutes&labels=enhancement%2C+wiki&template=wiki-addition.md&title=).
+If you happen to cross anything important which is worth covering and it isn't covered by this documentation, please create an [issue](https://github.com/TwentyFourMinutes/DulcisX/issues/new?assignees=TwentyFourMinutes&labels=enhancement%2C+wiki&template=wiki-addition.md&title=).
 
 ## About
 
