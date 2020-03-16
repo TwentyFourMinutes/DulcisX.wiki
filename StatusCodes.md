@@ -6,6 +6,8 @@
 
 The Visual Studio SDK return status codes such called `HResult`'s all over the place in form of integers. These status codes will also be occasionally returned by the package. Anyhow these status codes are not very well documented, so here is the full known list of these status codes.
 
+This information was collected from the official docs, which are avaialabe [here](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.vsconstants?view=visualstudiosdk-2017).
+
 | Name                                    	| Description                                                                                                                                                                                                                                                                              	| StatusCode  	|
 |-----------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
 | VS_E_PROJECTALREADYEXISTS               	| VS specific error HRESULT for "Project already exists".                                                                                                                                                                                                                                  	| -2147213344 	|
