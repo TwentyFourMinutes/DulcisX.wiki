@@ -3,8 +3,10 @@ It contains additional information to the already existing Visual Studio SDK and
 
 ### Quick Links
 
-- *[**M**icrosoft **D**ocs](https://docs.microsoft.com/en-us/dotnet/api/?view=visualstudiosdk-2017)*
+- *[Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/api/?view=visualstudiosdk-2017)*
 - *[VS 2019 Extensibility SDK Guides](https://docs.microsoft.com/en-us/visualstudio/extensibility/visual-studio-sdk?view=vs-2019)*
+- *[VSSDK Extensibilit -Samples](https://github.com/microsoft/VSSDK-Extensibility-Samples)*
+- *[Visual Studio Docs](https://github.com/MicrosoftDocs/visualstudio-docs/tree/master/docs/extensibility)*
 
 ## Contribute to the Docs
 
