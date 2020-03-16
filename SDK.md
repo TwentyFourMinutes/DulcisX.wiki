@@ -1,4 +1,4 @@
-# Welcome to the Documentation
+# Welcome to the SDK Documentation
 It contains additional information to the already existing Visual Studio SDK and much more.
 
 ### Quick Links
