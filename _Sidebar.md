@@ -1,7 +1,8 @@
+- [Home](https://github.com/TwentyFourMinutes/DulcisX/wiki)
 ***
-- [Home]
 - [Library]
-- [SDK](https://github.com/TwentyFourMinutes/DulcisX/wiki)
+***
+- [SDK](https://github.com/TwentyFourMinutes/DulcisX/wiki/SDK)
   - Utilities and Helpers
     - [HierarchyUtilities](https://github.com/TwentyFourMinutes/DulcisX/wiki/HierarchyUtilities)
     - [ComUtilities](https://github.com/TwentyFourMinutes/DulcisX/wiki/ComUtilities)
