@@ -3,7 +3,7 @@
 ### Quick Links
 
 - *[**D**ulcisX **D**ocumentation **O**verview](https://github.com/TwentyFourMinutes/DulcisX/wiki/SDK)*
-- *[Sourcecode](https://github.com/TwentyFourMinutes/DulcisX/blob/master/src/DulcisX/DulcisX/Core/Models/Enums/VisualStudio/VsRDTAttributeX.cs)*
+- *[Sourcecode](https://github.com/TwentyFourMinutes/DulcisX/blob/master/src/DulcisX/DulcisX/Core/Enums/VisualStudio/OpenNodeAttribute.cs)*
 
 ### About
 
