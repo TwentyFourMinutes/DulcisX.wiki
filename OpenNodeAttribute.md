@@ -1,4 +1,4 @@
-![](https://img.shields.io/badge/Source-DulcisX-blue) ![](https://img.shields.io/badge/namespace-DulcisX.Core.Models.Enums.VisualStudio-blue) ![](https://img.shields.io/badge/Type-Enum-seagreen)
+![](https://img.shields.io/badge/Source-DulcisX-blue) ![](https://img.shields.io/badge/namespace-DulcisX.Core.Enums.VisualStudio-blue) ![](https://img.shields.io/badge/Type-Enum-seagreen)
 
 ### Quick Links
 
