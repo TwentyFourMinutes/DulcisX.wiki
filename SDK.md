@@ -43,7 +43,7 @@ Lists DulcisX Enums which merge their appropriate VS SDK enums.
 
 ### Hierarchy
 
-- [**VsRDTAttributeX >**](https://github.com/TwentyFourMinutes/DulcisX/wiki/VsRDTAttributeX)
+- [**OpenNodeAttribute >**](https://github.com/TwentyFourMinutes/DulcisX/wiki/OpenNodeAttribute)
   - [__VSRDTATTRIB](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib?view=visualstudiosdk-2017)
   - [__VSRDTATTRIB1](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib1?view=visualstudiosdk-2017)
   - [__VSRDTATTRIB2](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.shell.interop.__vsrdtattrib2?view=visualstudiosdk-2017)
